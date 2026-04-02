@@ -1,0 +1,493 @@
+[
+  {
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "DFW" ,
+      "tAirportCode": "HYD" ,
+      "fCity": "Dallas",
+      "fCountry": "US",
+      "tCity": "Hyderabad",
+      "tCountry": "IN",
+      "fAirportName": "Dallas Fort Worth Intl",
+      "tAirportName": "Rajiv Gandhi Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "CLT" ,
+      "tAirportCode": "DEL" ,
+      "fCity": "Charlotte",
+      "fCountry": "US",
+      "tCity": "Delhi",
+      "tCountry": "IN",
+      "fAirportName": "Charlotte Douglas Intl",
+      "tAirportName": "Indira Gandhi Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "JFK" ,
+      "tAirportCode": "BLR" ,
+      "fCity": "New York",
+      "fCountry": "US",
+      "tCity": "Bangalore",
+      "tCountry": "IN",
+      "fAirportName": "La Guardia",
+      "tAirportName": "Kempegowda Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "ATL" ,
+      "tAirportCode": "BOM" ,
+      "fCity": "Atlanta",
+      "fCountry": "US",
+      "tCity": "Mumbai",
+      "tCountry": "IN",
+      "fAirportName": "Hartsfield Jackson Atlanta Intl",
+      "tAirportName": "Chhatrapati Shivaji International Airport"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "SFO" ,
+      "tAirportCode": "COK" ,
+      "fCity": "San Francisco",
+      "fCountry": "US",
+      "tCity": "Kochi",
+      "tCountry": "IN",
+      "fAirportName": "San Francisco Intl",
+      "tAirportName": "Cochin International Airport"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "IAD" ,
+      "tAirportCode": "MAA" ,
+      "fCity": "Washington",
+      "fCountry": "US",
+      "tCity": "Chennai",
+      "tCountry": "IN",
+      "fAirportName": "Washington Dulles Intl",
+      "tAirportName": "Chennai International Airport"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "ORD" ,
+      "tAirportCode": "DEL" ,
+      "fCity": "Chicago",
+      "fCountry": "US",
+      "tCity": "Delhi",
+      "tCountry": "IN",
+      "fAirportName": " Chicago O’Hare Intl",
+      "tAirportName": "Indira Gandhi Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "MCO" ,
+      "tAirportCode": "AMD" ,
+      "fCity": "Orlando",
+      "fCountry": "US",
+      "tCity": "Ahmedabad",
+      "tCountry": "IN",
+      "fAirportName": " Orlando Intl",
+      "tAirportName": "Sardar Vallabhbhai Patel Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "OMA" ,
+      "tAirportCode": "TRV" ,
+      "fCity": "Omaha",
+      "fCountry": "US",
+      "tCity": "Trivandrum",
+      "tCountry": "IN",
+      "fAirportName": "Eppley Airfield",
+      "tAirportName": "Trivandrum International Airport"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "SAN" ,
+      "tAirportCode": "CCU" ,
+      "fCity": "San Diego",
+      "fCountry": "US",
+      "tCity": "Kolkata",
+      "tCountry": "IN",
+      "fAirportName": "San Diego Intl",
+      "tAirportName": "Netaji Subhash Chandra Bose International Airport"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "MIA" ,
+      "tAirportCode": "ATQ" ,
+      "fCity": "Miami",
+      "fCountry": "US",
+      "tCity": "Amritsar",
+      "tCountry": "IN",
+      "fAirportName": "Miami Intl",
+      "tAirportName": "Amritsar Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+{
+  "searchQuery": {
+  "cabinClass": "ECONOMY",
+  "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+  "routeInfos": [{
+      "fAirportCode": "BOS" ,
+      "tAirportCode": "GOI" ,
+      "fCity": "Boston",
+      "fCountry": "US",
+      "tCity": "Goa",
+      "tCountry": "IN",
+      "fAirportName": "General Edward Lawrence Logan Intl)",
+      "tAirportName": "Goa Intl"
+    }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "US-IN"
+  }
+},
+
+ {
+ "searchQuery":{
+ "cabinClass":"ECONOMY",
+ "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+ "routeInfos":[{
+  "fAirportCode": "HYD" ,
+  "tAirportCode": "DFW" ,
+  "fCity": "Hyderabad",
+  "fCountry": "IN",
+  "tCity": "Dallas",
+  "tCountry": "US",
+  "fAirportName": "Rajiv Gandhi Intl",
+  "tAirportName": "Dallas Fort Worth Intl"
+   }
+  ],
+  "tType": "One Way",
+  "sut": "regular",
+  "sType": "IN-US"
+    }
+  },
+  {
+    "searchQuery":{
+    "cabinClass":"ECONOMY",
+    "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+    "routeInfos":[{
+     "fAirportCode": "DEL" ,
+     "tAirportCode": "CLT" ,
+     "fCity": "Delhi",
+     "fCountry": "IN",
+     "tCity": "Charlotte",
+     "tCountry": "US",
+     "fAirportName": "Indira Gandhi Intl",
+     "tAirportName": "Charlotte Douglas Intl"
+      }
+     ],
+     "tType": "One Way",
+     "sut": "regular",
+     "sType": "IN-US"
+       }
+     },
+
+  {
+   "searchQuery":{
+   "cabinClass":"ECONOMY",
+   "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+   "routeInfos":[{
+    "fAirportCode": "BLR" ,
+    "tAirportCode": "JFK" ,
+    "fCity": "Bangalore",
+         "fCountry": "IN",
+    "tCity": "New York",
+    "tCountry": "IN",
+    "fAirportName": "Kempegowda Intl",
+    "tAirportName": "La Guardia"
+     }
+    ],
+    "tType": "One Way",
+    "sut": "regular",
+    "sType": "IN-US"
+      }
+    },
+
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "BOM" ,
+          "tAirportCode": "ATL" ,
+          "fCity": "Mumbai",
+            "fCountry": "IN",
+          "tCity": "Atlanta",
+          "tCountry": "US",
+          "fAirportName": "Chhatrapati Shivaji International Airport",
+          "tAirportName": "Hartsfield Jackson Atlanta Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "COK" ,
+          "tAirportCode": "SFO" ,
+          "fCity": "Kochi",
+          "fCountry": "IN",
+          "tCity": "San Francisco",
+          "tCountry": "US",
+          "fAirportName": "Cochin International Airport",
+          "tAirportName": "San Francisco Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "MAA" ,
+          "tAirportCode": "IAD" ,
+          "fCity": "Chennai",
+          "fCountry": "IN",
+          "tCity": "Washington",
+          "tCountry": "US",
+          "fAirportName": "Chennai International Airport",
+          "tAirportName": "Washington Dulles Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "DEL" ,
+          "tAirportCode": "ORD" ,
+          "fCity": "Delhi",
+          "fCountry": "IN",
+          "tCity": "Chicago",
+          "tCountry": "US",
+          "fAirportName": "Indira Gandhi Intl",
+          "tAirportName": "Chicago O’Hare Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "AMD" ,
+          "tAirportCode": "MCO" ,
+          "fCity": "Ahmedabad",
+          "fCountry": "IN",
+          "tCity": "Orlando",
+          "tCountry": "CH",
+          "fAirportName": "Ahmedabad Intl",
+          "tAirportName": " Orlando Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "TRV" ,
+          "tAirportCode": "OMA" ,
+          "fCity": "Trivandrum",
+          "fCountry": "IND",
+          "tCity": "Omaha",
+          "tCountry": "US",
+          "fAirportName": "Trivandrum International Airport",
+          "tAirportName": "Eppley Airfield"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "CCU" ,
+          "tAirportCode": "SAN" ,
+          "fCity": "Kolkata",
+          "fCountry": "IND",
+          "tCity": "San Diego",
+          "tCountry": "US",
+          "fAirportName": "Netaji Subhash Chandra Bose International Airport",
+          "tAirportName": "San Diego Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "ATQ" ,
+          "tAirportCode": "MIA" ,
+          "fCity": "Amritsar",
+          "fCountry": "IND",
+          "tCity": "Miami",
+          "tCountry": "US",
+          "fAirportName": "Amritsar Intl",
+          "tAirportName": "Miami Intl"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    },
+    {
+      "searchQuery": {
+      "cabinClass": "ECONOMY",
+      "paxInfo": { "adult": 1, "child": 0, "infant": 0 },
+      "routeInfos": [{
+          "fAirportCode": "GOI" ,
+          "tAirportCode": "BOS" ,
+          "fCity": "Goa",
+          "fCountry": "IND",
+          "tCity": "Boston",
+          "tCountry": "US",
+          "fAirportName": "Goa Intl",
+          "tAirportName": "General Edward Lawrence Logan Intl)"
+        }
+      ],
+      "tType": "One Way",
+      "sut": "regular",
+      "sType": "IN-US"
+      }
+    }
+]

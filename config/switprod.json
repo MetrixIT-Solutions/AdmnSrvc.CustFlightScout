@@ -1,0 +1,22 @@
+{
+    "license": "Copyright (C) Skillworks IT - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Jan 2023",
+    "mongoDBConnection": "mongodb://localhost:8117/inf36510709_flightscout",
+
+    "fromMail": "noreply@indifly365.com",
+    "fromMailPswd": "abkmsyisacbldoum",
+    "mailServerHost": "smtp.gmail.com",
+    "mailServerPort": 587,
+    "paymentsMail": "accounts@indifly365.com",
+    "jwtSecretKey": "SWIT-INF365!&J*$D@^N-Admin|Prod",
+    "criptoEncryptKey": "A22!&J*$@^D|INF365#SwIt#17$|Prod",
+
+    "SearchAccessToken": "17631ac5d17e43da864317ccab2e75b8",
+    "mondieeflightSearchApi": "http://mas.trippro.com/resources/v2/Flights/search",
+    "getUsdCurrencyPriceDataApiKey1":"http://api.currencylayer.com/live?access_key=71561a1cad07113d83c51022a03b69ad",
+    "getUsdCurrencyPriceDataApiKey2":"http://api.currencylayer.com/live?access_key=5708b4ef11b60f511a6f80b22bc48a60",
+
+    "apiDomain": "https://infadapi.skillworksit.com/adcuflightscout/",
+    "adUiDomain": "https://admin.indifly365.com/",
+    "uiDomain": "https://indifly365.com/",
+    "ailPathDomain": "https://indifly365.com"
+}
